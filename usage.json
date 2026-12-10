@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:48:39+09:00",
+  "updated_at": "2026-12-10T16:48:39+09:00",
   "services": [
     {
       "id": "codex",
       "name": "Codex",
       "status": "ok",
-      "weekly_remaining_percent": 42,
+      "weekly_remaining_percent": 38,
       "weekly_reset_at": "2026-12-10T10:32:30+00:00",
-      "five_hour_remaining_percent": 97,
+      "five_hour_remaining_percent": 66,
       "five_hour_reset_at": "2026-12-10T09:46:15+00:00"
     },
     {
       "id": "claude_code",
       "name": "Claude Code",
-      "status": "error"
+      "status": "not_connected"
     },
     {
       "id": "muse",
       "name": "Muse",
       "status": "ok",
-      "weekly_remaining_percent": 22,
+      "weekly_remaining_percent": 16,
       "weekly_reset_at": "2026-12-12T07:48:00+09:00",
       "extra_remaining_percent": 97
     },
