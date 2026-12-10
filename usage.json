@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T19:48:42+09:00",
+  "updated_at": "2026-12-10T22:48:41+09:00",
   "services": [
     {
       "id": "codex",
       "name": "Codex",
       "status": "ok",
       "weekly_remaining_percent": 100,
-      "weekly_reset_at": "2026-12-17T10:43:16+00:00",
-      "five_hour_remaining_percent": 94,
+      "weekly_reset_at": "2026-12-17T10:43:15+00:00",
+      "five_hour_remaining_percent": 93,
       "five_hour_reset_at": "2026-12-10T14:46:20+00:00"
     },
     {
