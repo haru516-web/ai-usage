@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T22:48:40+09:00",
+  "updated_at": "2026-12-12T01:48:41+09:00",
   "services": [
     {
       "id": "codex",
@@ -9,7 +9,7 @@
       "weekly_remaining_percent": 87,
       "weekly_reset_at": "2026-12-17T10:43:15+00:00",
       "five_hour_remaining_percent": 100,
-      "five_hour_reset_at": "2026-12-11T18:48:39+00:00"
+      "five_hour_reset_at": "2026-12-11T21:48:39+00:00"
     },
     {
       "id": "claude_code",
