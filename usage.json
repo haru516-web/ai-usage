@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T22:48:50+09:00",
+  "updated_at": "2026-12-16T01:48:52+09:00",
   "services": [
     {
       "id": "codex",
@@ -8,17 +8,17 @@
       "status": "ok",
       "weekly_remaining_percent": 12,
       "weekly_reset_at": "2026-12-19T06:20:09+00:00",
-      "five_hour_remaining_percent": 0,
-      "five_hour_reset_at": "2026-12-15T16:45:18+00:00"
+      "five_hour_remaining_percent": 100,
+      "five_hour_reset_at": "2026-12-15T21:48:49+00:00"
     },
     {
       "id": "claude_code",
       "name": "Claude Code",
       "status": "ok",
-      "weekly_remaining_percent": 92,
-      "weekly_reset_at": "2026-12-21T22:00:00.160493+00:00",
-      "five_hour_remaining_percent": 76,
-      "five_hour_reset_at": "2026-12-15T15:30:00.160471+00:00"
+      "weekly_remaining_percent": 81,
+      "weekly_reset_at": "2026-12-21T22:00:00.856003+00:00",
+      "five_hour_remaining_percent": 41,
+      "five_hour_reset_at": "2026-12-15T20:30:00.855981+00:00"
     },
     {
       "id": "muse",
