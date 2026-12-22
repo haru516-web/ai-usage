@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T01:48:50+09:00",
+  "updated_at": "2026-12-23T04:49:26+09:00",
   "services": [
     {
       "id": "codex",
@@ -15,9 +15,9 @@
       "id": "claude_code",
       "name": "Claude Code",
       "status": "ok",
-      "weekly_remaining_percent": 82,
+      "weekly_remaining_percent": 78,
       "weekly_reset_at": "2026-12-28T22:00:00+00:00",
-      "five_hour_remaining_percent": 63,
+      "five_hour_remaining_percent": 35,
       "five_hour_reset_at": "2026-12-22T19:50:00+00:00"
     },
     {
