@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:48:57+09:00",
+  "updated_at": "2026-12-25T19:49:03+09:00",
   "services": [
     {
       "id": "codex",
@@ -9,7 +9,7 @@
       "weekly_remaining_percent": 7,
       "weekly_reset_at": "2026-12-26T21:58:41+00:00",
       "five_hour_remaining_percent": 100,
-      "five_hour_reset_at": "2026-12-25T12:48:55+00:00"
+      "five_hour_reset_at": "2026-12-25T15:49:01+00:00"
     },
     {
       "id": "claude_code",
@@ -17,8 +17,8 @@
       "status": "ok",
       "weekly_remaining_percent": 91,
       "weekly_reset_at": "2026-12-28T22:00:00+00:00",
-      "five_hour_remaining_percent": 36,
-      "five_hour_reset_at": "2026-12-25T10:30:00+00:00"
+      "five_hour_remaining_percent": 100,
+      "five_hour_reset_at": "2026-12-25T15:30:00+00:00"
     },
     {
       "id": "muse",
@@ -32,17 +32,14 @@
       "id": "muse2",
       "name": "Muse こだま",
       "status": "ok",
-      "weekly_remaining_percent": 64,
+      "weekly_remaining_percent": 62,
       "weekly_reset_at": "2026-12-28T02:24:00+09:00",
       "extra_remaining_percent": 100
     },
     {
       "id": "muse3",
       "name": "Muse 先生",
-      "status": "ok",
-      "weekly_remaining_percent": 89,
-      "weekly_reset_at": "2026-12-28T20:52:00+09:00",
-      "extra_remaining_percent": 99
+      "status": "error"
     }
   ]
 }
