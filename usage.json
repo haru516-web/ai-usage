@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T07:48:47+09:00",
+  "updated_at": "2027-01-02T10:48:42+09:00",
   "services": [
     {
       "id": "codex",
@@ -9,7 +9,7 @@
       "weekly_remaining_percent": 100,
       "weekly_reset_at": "2027-01-08T19:48:36+00:00",
       "five_hour_remaining_percent": 100,
-      "five_hour_reset_at": "2027-01-02T00:48:36+00:00"
+      "five_hour_reset_at": "2027-01-02T06:48:40+00:00"
     },
     {
       "id": "claude_code",
@@ -23,8 +23,8 @@
       "id": "muse",
       "name": "Muse",
       "status": "ok",
-      "weekly_remaining_percent": 93,
-      "weekly_reset_at": "2027-01-02T08:43:00+09:00",
+      "weekly_remaining_percent": 100,
+      "weekly_reset_at": "2027-01-09T08:43:00+09:00",
       "extra_remaining_percent": 96
     },
     {
